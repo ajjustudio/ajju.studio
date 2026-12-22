@@ -1,1 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajay Sethi | AI & Motion Designer</title>
+<style>
+:root{--bg:#faf8ff;--card:#ffffff;--ink:#1d1830;--muted:#6b6485;--purple:#7c4dff;--purple-2:#b79cff;--soft:#efe8ff;--line:#e6defa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#eee6ff 0%,var(--bg) 60%);color:var(--ink);min-height:100vh;display:flex;justify-content:center;padding:32px 16px 56px}
+.wrap{width:100%;max-width:460px;display:flex;flex-direction:column;gap:14px}
+.profile{text-align:center;padding:8px 0 6px}
+.avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--purple),var(--purple-2));display:flex;align-items:center;justify-content:center;color:#fff;font-size:30px;font-weight:700;letter-spacing:1px;box-shadow:0 10px 30px rgba(124,77,255,.25)}
+h1{font-size:22px;font-weight:700}
+.role{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.tags span{font-size:12px;background:var(--soft);color:var(--purple);padding:5px 10px;border-radius:999px}
+.btn{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:0 2px 10px rgba(29,24,48,.04);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(124,77,255,.15)}
+.icon{width:40px;height:40px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.txt{flex:1;min-width:0}
+.txt b{display:block;font-size:15px}
+.txt small{color:var(--muted);font-size:12.5px}
+.arrow{color:var(--purple);font-size:18px}
+.course{background:linear-gradient(135deg,#7c4dff,#a383ff);color:#fff;border:none;box-shadow:0 12px 30px rgba(124,77,255,.35)}
+.course .icon{background:rgba(255,255,255,.2)}
+.course small{color:rgba(255,255,255,.85)}
+.course .arrow{color:#fff}
+.badge{display:inline-block;background:#fff;color:var(--purple);font-size:10.5px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:999px;margin-bottom:6px;text-transform:uppercase}
+.section-title{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:14px 2px 2px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shot{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);display:block}
+.shot .thumb{height:120px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;text-align:center;padding:10px}
+.shot .cap{padding:10px 12px}
+.shot .cap b{display:block;font-size:13px}
+.shot .cap small{color:var(--muted);font-size:11px}
+.t1{background:linear-gradient(160deg,#1d1830,#7c4dff)}
+.t2{background:linear-gradient(160deg,#b79cff,#7c4dff)}
+.t3{background:linear-gradient(160deg,#3a2c6b,#b79cff)}
+.t4{background:linear-gradient(160deg,#a383ff,#1d1830)}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:18px;line-height:1.6}
+footer b{color:var(--purple)}
+</style>
+</head>
+<body>
+<main class="wrap">
 
+  <header class="profile">
+    <div class="avatar">AS</div>
+    <h1>Ajay Sethi</h1>
+    <p class="role">AI &amp; Motion Designer · @ajju.studio<br>After Effects · Photoshop · Premiere · AI</p>
+    <div class="tags">
+      <span>AI Creative</span><span>Motion Design</span><span>Teaching Online</span>
+    </div>
+  </header>
+
+  <a class="btn course" href="#course">
+    <div class="icon">🎓</div>
+    <div class="txt">
+      <span class="badge">New Course</span>
+      <b>Your Course Name Here</b>
+      <small>Learn AI + After Effects step by step · Enroll now</small>
+    </div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="btn" href="https://www.youtube.com/@ajju.studio" target="_blank" rel="noopener">
+    <div class="icon">▶️</div>
+    <div class="txt"><b>YouTube: Latest Tutorials</b><small>Long-form AI and After Effects lessons</small></div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="btn" href="https://www.instagram.com/ajju.studio" target="_blank" rel="noopener">
+    <div class="icon">📸</div>
+    <div class="txt"><b>Instagram: AI Reels</b><small>Short tutorials and concept videos</small></div>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="btn" href="https://in.pinterest.com/ajaysethi27/" target="_blank" rel="noopener" id="pinterest">
+    <div class="icon">📌</div>
+    <div class="txt"><b>Pinterest: AI Design Pins</b><small>Ideas, templates and inspiration</small></div>
+    <span class="arrow">→</span>
+  </a>
+
+  <p class="section-title">AI Concept Work</p>
+  <div class="work">
+    <a class="shot" href="#work">
+      <div class="thumb t1">YSL Black Opium<br>Concept Ad</div>
+      <div class="cap"><b>Black Opium Concept</b><small>Fan concept piece · not an official ad</small></div>
+    </a>
+    <a class="shot" href="#work">
+      <div class="thumb t2">Amul Kool<br>Fox Concept</div>
+      <div class="cap"><b>Amul Kool Concept</b><small>Fan concept piece · not an official ad</small></div>
+    </a>
+    <a class="shot" href="#work">
+      <div class="thumb t3">AI Brand<br>Concept Posters</div>
+      <div class="cap"><b>Brand Posters</b><small>Made fully with AI tools</small></div>
+    </a>
+    <a class="shot" href="#work">
+      <div class="thumb t4">Motion Reels<br>After Effects</div>
+      <div class="cap"><b>AE Motion Reels</b><small>Editorial motion design</small></div>
+    </a>
+  </div>
+
+  <a class="btn" href="https://www.instagram.com/ajju.studio" target="_blank" rel="noopener">
+    <div class="icon">✨</div>
+    <div class="txt"><b>Follow @ajju.studio</b><small>New AI and motion breakdowns every week</small></div>
+    <span class="arrow">→</span>
+  </a>
+
+  <footer>
+    Concept pieces are my own creative work, not official brand ads.<br>
+    <b>© Ajay Sethi · @ajju.studio</b>
+  </footer>
+
+</main>
+</body>
+</html>
