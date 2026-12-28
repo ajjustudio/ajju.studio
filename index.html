@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ajay Sethi | AI & Motion Designer</title>
+<title>Ajay Sethi | AI &amp; Motion Designer</title>
+<meta name="description" content="After Effects project files, tutorials and motion design by Ajay Sethi, @ajju.studio.">
 <style>
 :root{--bg:#faf8ff;--card:#ffffff;--ink:#1d1830;--muted:#6b6485;--purple:#7c4dff;--purple-2:#b79cff;--soft:#efe8ff;--line:#e6defa}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -22,11 +23,33 @@ h1{font-size:22px;font-weight:700}
 .txt b{display:block;font-size:15px}
 .txt small{color:var(--muted);font-size:12.5px}
 .arrow{color:var(--purple);font-size:18px}
-.course{background:linear-gradient(135deg,#7c4dff,#a383ff);color:#fff;border:none;box-shadow:0 12px 30px rgba(124,77,255,.35)}
-.course .icon{background:rgba(255,255,255,.2)}
-.course small{color:rgba(255,255,255,.85)}
-.course .arrow{color:#fff}
-.badge{display:inline-block;background:#fff;color:var(--purple);font-size:10.5px;font-weight:700;letter-spacing:.5px;padding:3px 8px;border-radius:999px;margin-bottom:6px;text-transform:uppercase}
+.store{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px;box-shadow:0 12px 30px rgba(124,77,255,.14);scroll-margin-top:16px}
+.store h2{font-size:21px;font-weight:700}
+.store p{color:var(--muted);font-size:14px;line-height:1.5;margin-top:6px}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.file{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.file img{display:block;width:100%;height:auto;aspect-ratio:1}
+.file .cap{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.file b{font-size:14px;line-height:1.3}
+.file .price{font-size:17px;font-weight:700;color:#5a2be0;margin-bottom:8px}
+.buy,.soon{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;font-size:14px;font-weight:700;text-align:center;text-decoration:none;padding:6px 8px;line-height:1.25}
+.buy{background:#6a35f2;color:#fff}.buy:hover{background:#5a2be0}
+.buy:focus-visible,.btn:focus-visible{outline:3px solid #1d1830;outline-offset:3px}
+.soon{background:var(--soft);color:#4b3a80;font-size:12.5px;font-weight:600}
+.store .note{font-size:12.5px;margin-top:14px}
+.all{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:14px;border:2px solid #6a35f2;border-radius:12px;color:#5a2be0;font-size:15px;font-weight:700;text-decoration:none}
+.all:hover{background:var(--soft)}.all:focus-visible{outline:3px solid #1d1830;outline-offset:3px}
+.section-title{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin:14px 2px 2px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shot{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);display:block}
+.shot .thumb{height:120px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;text-align:center;padding:10px}
+.shot .cap{padding:10px 12px}
+.shot .cap b{display:block;font-size:13px}
+.shot .cap small{color:var(--muted);font-size:11px}
+.t1{background:linear-gradient(160deg,#1d1830,#7c4dff)}
+.t2{background:linear-gradient(160deg,#b79cff,#7c4dff)}
+.t3{background:linear-gradient(160deg,#3a2c6b,#b79cff)}
+.t4{background:linear-gradient(160deg,#a383ff,#1d1830)}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:18px;line-height:1.6}
 footer b{color:var(--purple)}
 </style>
@@ -43,15 +66,12 @@ footer b{color:var(--purple)}
     </div>
   </header>
 
-  <a class="btn course" href="#course">
-    <div class="icon">🎓</div>
-    <div class="txt">
-      <span class="badge">New Course</span>
-      <b>Your Course Name Here</b>
-      <small>Learn AI + After Effects step by step · Enroll now</small>
-    </div>
-    <span class="arrow">→</span>
-  </a>
+  <section class="store" id="store">
+    <h2>After Effects files</h2>
+    <p>The real project files from my reels. Pay on Razorpay with UPI or card, and your download opens right after payment.</p>
+    <div class="files" id="files"></div>
+    <a class="all" href="store.html">See all files</a>
+  </section>
 
   <a class="btn" href="https://www.youtube.com/@ajju.studio" target="_blank" rel="noopener">
     <div class="icon">▶️</div>
@@ -83,5 +103,7 @@ footer b{color:var(--purple)}
   </footer>
 
 </main>
+<script src="files.js"></script>
+<script>showFiles(document.getElementById("files"), 4);</script>
 </body>
 </html>
