@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to edit your After Effects file | @ajju.studio</title>
+<meta name="description" content="Opening an @ajju.studio After Effects file for the first time? What to change, what to leave alone, and quick fixes.">
+<style>
+:root{--bg:#faf8ff;--card:#fff;--ink:#1d1830;--muted:#625b7d;--soft:#efe8ff;--line:#e6defa;--buy-dark:#5a2be0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#eee6ff 0%,var(--bg) 60%);color:var(--ink);min-height:100vh;padding:32px 16px 56px;font-size:16px;line-height:1.6}
+main{max-width:680px;margin:0 auto}
+a{color:var(--buy-dark);font-weight:700}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;text-decoration:none}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin-top:8px}
+.lead{color:var(--muted);font-size:17px;margin-top:10px}
+h2{font-size:22px;line-height:1.25;margin:36px 0 12px}
+dl{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+dl>div{padding:14px 16px}
+dl>div+div{border-top:1px solid var(--line)}
+dt{font-weight:700}
+dd{color:var(--muted);margin-top:2px}
+dd b{color:var(--ink)}
+ol{padding-left:22px}
+li{padding-left:4px;margin-bottom:8px}
+.red{color:#c8102e;font-weight:700}
+.end{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="store.html">← The library</a>
+  <h1>First time opening one of my files?</h1>
+  <p class="lead">You can put in your own text, pictures and camera move without touching the animation. This works the same way in every After Effects file here.</p>
+
+  <h2>Before you open it</h2>
+  <ol>
+    <li>Unzip the whole folder. Keep the project file and the pictures folder together.</li>
+    <li>Install the fonts from the Fonts folder.</li>
+    <li>Open the .aep file in After Effects 2026 or newer.</li>
+    <li>Go to File &gt; Save As and give it a new name, so the original stays safe.</li>
+  </ol>
+
+  <h2>Change these first</h2>
+  <dl>
+    <div><dt>Text</dt><dd>Open a scene, double click a text layer and type. The animation stays. In many files the layer name starts with <b>TEXT</b> or <b>EDIT HERE</b>.</dd></div>
+    <div><dt>Pictures</dt><dd>In the Project panel, right click a picture, then Replace Footage &gt; File. A picture of the same size, with its background removed, fits best. Files made only of shapes have no pictures to change.</dd></div>
+    <div><dt>Camera</dt><dd>Move only the null made for it. Look for <b>CAMERA</b> in its name. Leave the real camera layer alone.</dd></div>
+    <div><dt>Voice and music</dt><dd>These are not included. Drop your own audio into the main comp.</dd></div>
+  </dl>
+
+  <h2>See red numbers?</h2>
+  <p>A value in <span class="red">red</span> runs on an expression, a small line of code. It keeps dust, sparks, rain and shakes moving without keyframes. If you drag that layer and it does not go where you want, this is why.</p>
+  <p style="margin-top:12px">To use normal keyframes instead:</p>
+  <ol style="margin-top:8px">
+    <li>Select the layer and press E twice to see its expressions.</li>
+    <li>Click the name of the property, such as Position.</li>
+    <li>Go to Animation &gt; Keyframe Assistant &gt; Convert Expression to Keyframes.</li>
+  </ol>
+
+  <h2>Quick fixes</h2>
+  <dl>
+    <div><dt>A file is missing</dt><dd>Right click it &gt; Replace Footage &gt; File, and pick the same name in the pictures folder.</dd></div>
+    <div><dt>The text looks different</dt><dd>The font is not installed. Install it, then restart After Effects.</dd></div>
+    <div><dt>Preview is slow</dt><dd>Set the preview resolution to Half or Quarter. Your final render is not affected.</dd></div>
+    <div><dt>A shake or burst comes at the wrong time</dt><dd>Move the whole scene in the main comp, not single layers inside the scene. Everything in the scene then moves together.</dd></div>
+  </dl>
+
+  <section id="which" hidden>
+    <h2>Which file suits you?</h2>
+    <dl id="levels"></dl>
+  </section>
+
+  <p class="end">Stuck? Write to <a href="mailto:sethiajayy3@gmail.com">sethiajayy3@gmail.com</a> with a screenshot.</p>
+</main>
+<script src="files.js"></script>
+<script>
+// Files appear here by themselves once they are on sale.
+const live = FILES.filter(f => f.level && Date.parse(f.opens) <= Date.now());
+live.forEach(f => {
+  const d = document.createElement("div"), t = document.createElement("dt"), x = document.createElement("dd");
+  t.textContent = f.name; x.textContent = f.level; d.append(t, x);
+  document.getElementById("levels").append(d);
+});
+document.getElementById("which").hidden = !live.length;
+</script>
+</body>
+</html>

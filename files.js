@@ -1,27 +1,52 @@
 // One list for both pages. To add a file, copy one block, change it, and upload its cover next to this file.
 // offer and offerUrl: the price and Razorpay page for the first 24 hours after opens. Leave both out for no offer.
 // type: the shelf it sits on, one of TYPES below.
+// level: one line for beginners, shown on how-to-edit.html once the file is on sale.
 // opens: when the file goes on sale. Until then the page shows only a blurred cover and the date, never the name.
 const FILES = [
   {
-    name: "One Ball, One Full Story", type: "ae", price: "₹799", cover: "cover-one-ball.jpg",
+    name: "One Ball, One Full Story", type: "ae",
+    level: "Easy. Good first file.",
+    price: "₹799", cover: "cover-one-ball.jpg",
     about: "A ball meets a locked door, a broken heart, a hill and a clock, then climbs into 2027. All shape layers.",
     url: "https://rzp.io/rzp/ajju-one-ball", opens: "2026-12-27T20:30:00+05:30"
   },
   {
-    name: "One Day vs Day One", type: "ae", price: "₹799", cover: "cover-one-day.jpg",
+    name: "He Passed Maths", type: "ae",
+    level: "Medium. The hanging pieces and camera shake run on expressions.",
+    price: "₹1,499", cover: "cover-maths.jpg",
+    about: "The full story reel about a boy who failed every subject except one, with a black hole made only from effects. Images made with AI.",
+    url: "https://rzp.io/rzp/ajju-he-passed-maths",
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-maths-offer", opens: "2026-12-29T20:30:00+05:30"
+  },
+  {
+    name: "The Ban", type: "ae",
+    level: "Medium. The flying paper and sparks run on expressions.",
+    price: "₹1,499", cover: "cover-the-ban.jpg",
+    about: "The full New Year story reel, with a ball of 100 bulbs and a night of falling sparks. Images made with AI.",
+    url: "https://rzp.io/rzp/ajju-the-ban",
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-the-ban-offer", opens: "2026-12-30T20:30:00+05:30"
+  },
+  {
+    name: "One Day vs Day One", type: "ae",
+    level: "Easy text and calendar. The characters use a rig: move the nulls, the arms and legs follow.",
+    price: "₹799", cover: "cover-one-day.jpg",
     about: "Two rigged characters and a calendar that counts a full year from one slider. All shape layers.",
     url: "https://rzp.io/rzp/ajju-one-day",
     offer: "₹719", offerUrl: "https://rzp.io/rzp/ajju-one-day-offer", opens: "2026-12-31T20:30:00+05:30"
   },
   {
-    name: "She Sold Time", type: "ae", price: "₹1,499", cover: "cover-she-sold-time.jpg",
+    name: "She Sold Time", type: "ae",
+    level: "Text is easy, it has its own folder. The dust, rain and flying pieces are for people who know After Effects.",
+    price: "₹1,499", cover: "cover-she-sold-time.jpg",
     about: "The full Ruth Belville story reel, with a photo that shouts. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-she-sold-time",
     offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-sold-time-offer", opens: "2027-01-01T20:30:00+05:30"
   },
   {
-    name: "21 Elephants", type: "ae", price: "₹1,499", cover: "cover-21-elephants.jpg",
+    name: "21 Elephants", type: "ae",
+    level: "Text, pictures and camera are easy. The walking elephants are for people who know After Effects.",
+    price: "₹1,499", cover: "cover-21-elephants.jpg",
     about: "The full Lawrence Anthony story reel, with text that sits behind the elephant. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-21-elephants",
     offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-elephants-offer", opens: "2027-01-02T20:30:00+05:30"
@@ -35,7 +60,15 @@ const FILES = [
     name: "Product Ad Poster Pack", type: "posters", price: "₹999", cover: "cover-ad-posters.jpg",
     about: "Ten finished product ads as layered Photoshop files. Every word is editable, fonts included. Photos made with AI.",
     url: "https://rzp.io/rzp/ajju-ad-posters",
-    offer: "₹899", offerUrl: "https://rzp.io/rzp/ajju-ad-posters-offer", opens: "2026-12-30T20:30:00+05:30"
+    offer: "₹899", offerUrl: "https://rzp.io/rzp/ajju-ad-posters-offer", opens: "2026-12-29T11:00:00+05:30"
+  },
+  {
+    name: "The Great Hedge of India", type: "ae",
+    level: "Text, pictures and camera are easy. It is a big project, so take it one scene at a time.",
+    price: "₹1,499", cover: "cover-great-hedge.jpg",
+    about: "The full story reel about a wall of thorns across India, with a number that counts to 12,000. Images made with AI.",
+    url: "https://rzp.io/rzp/ajju-great-hedge",
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-hedge-offer", opens: "2027-01-03T20:30:00+05:30"
   }
 ];
 
