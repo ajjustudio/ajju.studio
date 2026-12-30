@@ -41,7 +41,7 @@ const FILES = [
     price: "₹1,499", cover: "cover-she-sold-time.jpg",
     about: "The full Ruth Belville story reel, with a photo that shouts. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-she-sold-time",
-    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-sold-time-offer", opens: "2027-01-01T20:30:00+05:30"
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-sold-time-offer", opens: "2027-01-02T20:30:00+05:30"
   },
   {
     name: "21 Elephants", type: "ae",
@@ -49,7 +49,7 @@ const FILES = [
     price: "₹1,499", cover: "cover-21-elephants.jpg",
     about: "The full Lawrence Anthony story reel, with text that sits behind the elephant. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-21-elephants",
-    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-elephants-offer", opens: "2027-01-02T20:30:00+05:30"
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-elephants-offer", opens: "2027-01-07T20:30:00+05:30"
   },
   {
     name: "10 Product Ad Prompts", type: "prompts", price: "₹499", cover: "cover-ad-prompts.jpg",
@@ -68,7 +68,7 @@ const FILES = [
     price: "₹1,499", cover: "cover-great-hedge.jpg",
     about: "The full story reel about a wall of thorns across India, with a number that counts to 12,000. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-great-hedge",
-    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-hedge-offer", opens: "2027-01-03T20:30:00+05:30"
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-hedge-offer", opens: "2027-01-05T20:30:00+05:30"
   }
 ];
 
