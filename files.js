@@ -69,6 +69,14 @@ const FILES = [
     about: "The full story reel about a wall of thorns across India, with a number that counts to 12,000. Images made with AI.",
     url: "https://rzp.io/rzp/ajju-great-hedge",
     offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-hedge-offer", opens: "2027-01-05T20:30:00+05:30"
+  },
+  {
+    name: "He Built Light", type: "ae",
+    level: "Text, pictures and camera are easy. To change the light, redraw its path with the Pen tool.",
+    price: "₹1,499", cover: "cover-he-built-light.jpg",
+    about: "The full story reel about a boy who lit up his home with scrap, with one line of light that runs through every scene. Images made with AI.",
+    url: "https://rzp.io/rzp/ajju-he-built-light",
+    offer: "₹1,349", offerUrl: "https://rzp.io/rzp/ajju-light-offer", opens: "2027-01-09T20:30:00+05:30"
   }
 ];
 
